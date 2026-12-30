@@ -1,33 +1,17 @@
 # Sahil Thakur
 
-**Frontend developer and graphic designer** · Udaipur, India
+**Data Analyst · Udaipur, India**
 
-I design for the screen and build what I design. My work ranges from responsive storefronts and landing pages to campaign graphics and short-form video.
+I use SQL, Python, Excel and Power BI to investigate business questions in US commercial insurance. My background in insurance operations shapes how I check the data and explain what the numbers mean.
 
-[Portfolio](https://sahilthakurportfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sahil-thakur-7ba765213/) · [Résumé (PDF)](https://sahilthakurportfolio.vercel.app/Sahil-Thakur.pdf)
+## [US commercial insurance analysis](https://github.com/sahilthakur9461/data-analysis)
 
-## Explore my work
+Which line contributed the most to premium growth in 2025? Across 50 states and Washington, D.C., commercial auto liability accounted for **59.6% of the $8.49 billion increase** across the three lines I studied.
 
-### [Gadget Galaxy](https://gadgetgalaxy-sahil.vercel.app/) · React storefront
-
-Browse electronics by category, open a product and change its quantity in the cart. The portfolio demo stores the cart in your browser and uses sample products. Checkout is simulated.
-
-[Try the catalogue](https://gadgetgalaxy-sahil.vercel.app/#/Product) · [Internship repository](https://github.com/sahilthakur9461/gadgetgalaxy)
-
-### [UsabilityHub](https://usabilityhub-sahil.vercel.app/) · HTML and CSS
-
-An independent frontend exercise based on the UsabilityHub landing page. The layout adapts the navigation, feature grid and examples for smaller screens.
-
-### [Jaipur3D](https://sahilthakurportfolio.vercel.app/#work) · Visual identity
-
-An AI-assisted design study for a page about Jaipur’s history. A panoramic cover and two compact emblems explore how the same landmark reads at different sizes.
-
-## Tools I use
-
-| Work | Tools |
+| Question | How I investigated it |
 | --- | --- |
-| Frontend | HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Material UI |
-| Visual design | Figma, Canva, Adobe Lightroom |
-| Video editing | Premiere Pro, DaVinci Resolve, Filmora |
+| Where did premiums grow fastest? | Ranked states by dollar and percentage growth using SQL window functions. |
+| Do the totals reconcile? | Checked state data against national controls with Python and pandas. |
+| How did property underwriting change? | Compared loss ratios in Excel and built interactive Power BI views using DAX. |
 
-I’m open to frontend development and graphic design opportunities. [Get in touch](https://sahilthakurportfolio.vercel.app/#contact).
+[Explore the analysis](https://github.com/sahilthakur9461/data-analysis) · [Connect on LinkedIn](https://www.linkedin.com/in/sahil-thakur-7ba765213/)
